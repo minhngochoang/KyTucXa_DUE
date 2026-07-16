@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Remix: Quản lý KTX DUE",
+  "description": "Hệ thống hỗ trợ quản lý ký túc xá Trường Đại học Kinh tế - Đại học Đà Nẵng",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

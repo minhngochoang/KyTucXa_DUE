@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-navy: #003b73;
+  --color-blue-due: #0b63ce;
+  --color-green-due: #009b5a;
+  --color-orange-due: #f26b21;
+  --color-red-due: #dc2626;
+  --color-yellow-due: #f7b928;
+  --color-bg-due: #edf2f7;
+  --color-text-due: #0f2b46;
+  --color-muted-due: #66768a;
+  --color-border-due: #cbd5e1;
+  --color-soft-blue: #edf5ff;
+  --color-soft-green: #e9f8f1;
+  --color-soft-orange: #fff1e8;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: #edf2f7;
+  color: var(--color-text-due);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Eye-safe, high-contrast border overrides for clear page boundaries */
+.border-\[\#e2eaf3\],
+.border-\[\#E2E8F0\],
+.border-\[\#dce8f4\],
+.border-slate-100,
+.border-slate-200,
+.border-gray-100,
+.border-gray-200 {
+  border-color: #cbd5e1 !important; /* slate-300 level for perfect visibility of section frames */
+}
+
+/* Ensure border dividers inside cards or tables stand out clearly */
+.border-b {
+  border-bottom-color: #cbd5e1 !important;
+}
+
+.border-t {
+  border-top-color: #cbd5e1 !important;
+}
+
+.border-l {
+  border-left-color: #cbd5e1 !important;
+}
+
+.border-r {
+  border-right-color: #cbd5e1 !important;
+}
+
+/* Inputs & Form Elements borders */
+input, select, textarea {
+  border-color: #cbd5e1 !important;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: #0b63ce !important;
+}
+
